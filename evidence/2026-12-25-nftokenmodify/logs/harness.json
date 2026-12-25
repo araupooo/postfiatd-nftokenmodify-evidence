@@ -1,0 +1,259 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type61_delegatable_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_dynamicnft_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_v11_off_extra_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "both_features_on_preflight_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_universal_only_default_mask",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_nonuniversal_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_owner_equals_account_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_owner_absent_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_owner_other_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_uri_absent_ok_removal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_uri_len1_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_uri_len256_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_uri_len0_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_uri_len257_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_uri_huge_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_owner_eq_precedes_uri_check",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_token_not_found_no_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_token_other_owner_no_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_owner_absent_defaults_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_owner_present_used",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_immutable_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_mutable_with_other_flags_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_flags_only_mutable_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_nonmutable_flags_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issuer_is_account_no_minter_lookup",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_minter_is_account_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_minter_other_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_minter_absent_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issuer_account_missing_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_notfound_precedes_mutable",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_immutable_precedes_issuer_auth",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_owner_not_sender_issuer_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_owner_not_sender_minter_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_holder_self_not_issuer_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_set_uri_replaces",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_set_uri_when_field_absent",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_remove_uri_when_absent_in_tx",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_remove_uri_already_absent_noop",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_page_missing_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_token_not_in_page_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_owner_resolution_present",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_owner_resolution_absent",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_preserves_other_tokens",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "token_id_flags_big_endian_mutable",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "token_id_issuer_offset4",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "result_codes_numeric",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "field_numbers",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "max_uri_and_mutable_constants",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "end_to_end_issuer_modify_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "end_to_end_minter_remove_uri_success",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "b7986817f8928ceeac82b737ba3cc266a505df76af92360c3006116816d258f5",
+  "overall_pass": true,
+  "passed": 50,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 50
+}
